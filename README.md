@@ -16,11 +16,6 @@ Microsoft Access workflow.
 I like learning by building, and I've taught myself a lot along the way,
 often with self-imposed one-month deadlines to simulate real work conditions.
  
-- ⚙️ Currently working on `push_swap` at 1337
-- 🌱 Learning how computers work from the ground up with Nand2Tetris
-- 🌍 Based in Khouribga, Morocco, with a goal of working remotely
-- 💬 Arabic (Darija), French, English
- 
 ---
  
 ### 🛠️ Tech Stack
@@ -45,18 +40,7 @@ often with self-imposed one-month deadlines to simulate real work conditions.
 | [TerraVita ↗](https://terravita.netlify.app) | Seasonal travel platform with mobile-first design | HTML · CSS · JS |
  
 ---
- 
-### 🧠 1337 Progress
- 
-| Project | What it's about | Status |
-|---|---|---|
-| Libft | My own C standard library functions and linked lists | ✅ Passed |
-| ft_printf | A reimplementation of `printf` | ✅ Passed |
-| get_next_line | Reading a file descriptor line by line | ✅ Passed |
-| push_swap | Sorting with two stacks and a limited set of operations | 🚧 In progress |
- 
----
- 
+
 ### 🔗 Let's Connect
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-zahira--elmahjour.netlify.app-blue?style=flat&logo=netlify)](https://zahira-elmahjour.netlify.app)  
